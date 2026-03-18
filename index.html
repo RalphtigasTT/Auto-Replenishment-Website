@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Auto Replenishment Tool</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header>
+      <div class="header-container">
+        <div class="site-title">AUTO-REPLENISHMENT AUTOMATION</div>
+        <nav class="menu">
+          <a href="allocations.html">Franchisee Allocations</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <h1>Auto Replenishment Automation</h1>
+    <p>Enter stock quantities and allocations below</p>
+
+    <table id="stockTable">
+      <thead>
+        <tr class="copy-paste-buttons">
+          <th onclick="copyColumn(0)">📋 Copy</th>
+          <th onclick="copyColumn(1)">📋 Copy</th>
+          <th onclick="copyColumn(2)">📋 Copy</th>
+          <th onclick="copyColumn(3)">📋 Copy</th>
+        </tr>
+        <tr class="copy-paste-buttons">
+          <th onclick="pasteColumn(0)">📥 Paste</th>
+          <th onclick="pasteColumn(1)">📥 Paste</th>
+          <th onclick="pasteColumn(2)">📥 Paste</th>
+          <th onclick="pasteColumn(3)">📥 Paste</th>
+        </tr>
+        <tr>
+          <th>Stocks Name</th>
+          <th>Stocks Quantity</th>
+          <th>Allocation Name</th>
+          <th>Allocation Quantity</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td contenteditable="true">Amoxil 100s (regimed)</td>
+          <td contenteditable="true">25</td>
+          <td contenteditable="true">Amoxil 100s</td>
+          <td contenteditable="true">2</td>
+        </tr>
+        <tr>
+          <td contenteditable="true">Amoxil 100s (non-regimed)</td>
+          <td contenteditable="true">10</td>
+          <td contenteditable="true">Paracetamol 30s</td>
+          <td contenteditable="true">1</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <button onclick="addRow()">➕ Add Rows</button>
+    <button onclick="calculate()">📦 Check Orders</button>
+    <button onclick="continueSelection()">▶ Continue Selection</button>
+
+    <h2>Items to Order</h2>
+
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>Item Name</th>
+          <th>Order Quantity</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <!-- Modal -->
+    <div id="stockModal" class="modal">
+      <div class="modal-content">
+        <h3 id="modalTitle"></h3>
+        <div id="packIndicator"></div>
+        <div id="progressCounter"></div>
+        <div id="modalButtons"></div>
+        <div class="modal-actions">
+          <button onclick="confirmSelection()">Done</button>
+          <button onclick="goBack()">Back</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="footer-container">
+        <p>Created by: Ralph Oliver A. Jonson</p>
+        <p>
+          Follow me on
+          <a href="https://www.facebook.com/ralph.jonson.923" target="_blank"
+            >Facebook</a
+          >
+        </p>
+        <p>&copy; 2026 Auto-Replenishment Automation. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
